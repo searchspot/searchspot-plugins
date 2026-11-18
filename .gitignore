@@ -1,0 +1,22 @@
+# Build output
+dist/
+*.zip
+
+# OS and editor files (the Claude plugin directory blocks these inside a plugin folder)
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and agent state: never commit
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# ChatGPT dev-mode app references cannot be in a public package
+*.app.json

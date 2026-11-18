@@ -1,0 +1,22 @@
+{
+  "name": "searchspot",
+  "displayName": "SearchSpot",
+  "version": "1.0.0",
+  "description": "Plan and book trips with SearchSpot: search hotels, flights, places, tours and weather with live prices, keep trips with price watches and reminders, and hand off to SearchSpot checkout to book.",
+  "author": {
+    "name": "SearchSpot",
+    "url": "https://www.searchspot.ai"
+  },
+  "homepage": "https://www.searchspot.ai",
+  "privacyPolicyUrl": "https://www.searchspot.ai/privacy-policy",
+  "repository": "https://github.com/searchspot/searchspot-plugins",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "trip planning",
+    "hotels",
+    "flights",
+    "itinerary",
+    "booking"
+  ]
+}

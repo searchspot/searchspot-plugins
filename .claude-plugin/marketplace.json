@@ -1,0 +1,15 @@
+{
+  "name": "searchspot",
+  "description": "SearchSpot plugins for Claude Code: plan and book trips with SearchSpot.",
+  "owner": {
+    "name": "SearchSpot",
+    "url": "https://www.searchspot.ai"
+  },
+  "plugins": [
+    {
+      "name": "searchspot",
+      "source": "./claude",
+      "description": "Plan and book trips with SearchSpot: live hotel, flight, place and tour search, saved trips with price watches and reminders, and checkout on searchspot.ai."
+    }
+  ]
+}
