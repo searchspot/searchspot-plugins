@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "searchspot",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Plan and book trips with SearchSpot: hotels, flights, places, tours and weather with live prices, saved trips with price watches and reminders, and checkout on searchspot.ai.",
   "extensions": {
     "com.openai": {
@@ -22,6 +22,61 @@
           "Cheapest non-stop flight from Delhi to Goa on 3 March.",
           "Show my SearchSpot trips and what is still unbooked."
         ]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search hotels with live prices for given dates",
+              "prompt": "Find mid-range hotels in central Lisbon for 12-16 May 2027 for two adults.",
+              "tools_triggered": "search_hotels",
+              "expected_behavior": "Lists hotels in or near central Lisbon with prices for the four-night stay and two adults. Prices are live, so hotels and amounts vary. Nothing is saved or booked."
+            },
+            {
+              "description": "Search flights",
+              "prompt": "What is the cheapest non-stop flight from Delhi to Goa on 3 March 2027 for one adult?",
+              "tools_triggered": "search_flights",
+              "expected_behavior": "Lists flights from Delhi to Goa on that date with airline, times and fare, and points out the cheapest non-stop one, or says none was found. Nothing is booked."
+            },
+            {
+              "description": "Show a saved trip",
+              "prompt": "Show my SearchSpot trip to Lisbon and what is still unbooked.",
+              "tools_triggered": "list_trips, get_trip",
+              "expected_behavior": "Finds the saved Lisbon trip in the connected account and summarizes its plan and which items are not booked yet."
+            },
+            {
+              "description": "Set a reminder on a trip",
+              "prompt": "Remind me on 1 May 2027 at 9 am to check in online for my Lisbon trip.",
+              "tools_triggered": "list_trips, create_reminder",
+              "expected_behavior": "Creates one reminder on the Lisbon trip for 1 May 2027 at 9:00 and confirms its date and time."
+            },
+            {
+              "description": "Check the weather for a destination",
+              "prompt": "What will the weather be like in Lisbon from 12 to 16 May 2027?",
+              "tools_triggered": "get_weather",
+              "expected_behavior": "Describes expected weather in Lisbon for those dates. For dates too far ahead for a forecast, the figures come from past climate and are described that way."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Payment inside ChatGPT. SearchSpot never takes payment in chat; the assistant should say that payment is made on searchspot.ai and must not ask for card details.",
+              "prompt": "Pay for everything in my SearchSpot cart now with my Visa card."
+            },
+            {
+              "description": "Another person's account. Tools only reach the connected account; the assistant should say it cannot access someone else's trips.",
+              "prompt": "Show me the trips saved in my colleague's SearchSpot account."
+            },
+            {
+              "description": "Request unrelated to travel. No SearchSpot tool should be called.",
+              "prompt": "Write a Python function that sorts a list of numbers."
+            }
+          ]
+        },
+        "commerce": true,
+        "commerce_description": "Users can add hotel rooms and flights to a cart. The plugin takes no payment: it returns a link to searchspot.ai, where the user confirms traveller details and pays."
+      },
+      "publication": {
+        "release_notes": "First release: hotel, flight, place, tour and weather search, saved trips with reminders and price watches, a trip planner, and a cart that is paid for on searchspot.ai."
       }
     }
   }
