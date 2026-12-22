@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "searchspot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan and book trips with SearchSpot: hotels, flights, places, tours and weather with live prices, saved trips with price watches and reminders, and checkout on searchspot.ai.",
   "extensions": {
     "com.openai": {
@@ -14,7 +14,7 @@
         "websiteURL": "https://www.searchspot.ai",
         "supportURL": "https://www.searchspot.ai/contact-us",
         "privacyPolicyURL": "https://www.searchspot.ai/privacy-policy",
-        "termsOfServiceURL": "https://www.searchspot.ai/terms",
+        "termsOfServiceURL": "https://www.searchspot.ai/terms-of-service",
         "logo": "./assets/logo.png",
         "defaultPrompt": [
           "Find a quiet boutique hotel in Lisbon for 12-16 May for two adults.",
