@@ -20,7 +20,7 @@
         "defaultPrompt": [
           "Find a quiet boutique hotel in Lisbon for 12-16 May for two adults.",
           "Cheapest non-stop flight from Delhi to Goa on 3 March.",
-          "Show my SearchSpot trips and what is still unbooked."
+          "Show my saved SearchSpot trips and their dates."
         ]
       },
       "review": {
@@ -39,16 +39,16 @@
               "expected_behavior": "Lists flights from Delhi to Goa on that date with airline, times and fare, and points out the cheapest non-stop one, or says none was found. Nothing is booked."
             },
             {
-              "description": "Show a saved trip",
-              "prompt": "Show my SearchSpot trip to Lisbon and what is still unbooked.",
-              "tools_triggered": "list_trips, get_trip",
-              "expected_behavior": "Finds the saved Lisbon trip in the connected account and summarizes its plan and which items are not booked yet."
+              "description": "List saved trips. The review account already has a Lisbon trip.",
+              "prompt": "Show my saved SearchSpot trips and their dates.",
+              "tools_triggered": "list_trips",
+              "expected_behavior": "Lists the trips saved in the connected account with their names, destinations and dates, including the Lisbon trip on 12-16 May 2027."
             },
             {
-              "description": "Set a reminder on a trip",
-              "prompt": "Remind me on 1 May 2027 at 9 am to check in online for my Lisbon trip.",
+              "description": "Set a reminder on a saved trip. The review account already has a Lisbon trip.",
+              "prompt": "Remind me on 1 May 2027 at 9 am Lisbon time to check in online for my Lisbon trip.",
               "tools_triggered": "list_trips, create_reminder",
-              "expected_behavior": "Creates one reminder on the Lisbon trip for 1 May 2027 at 9:00 and confirms its date and time."
+              "expected_behavior": "Creates one reminder on the Lisbon trip for 1 May 2027 at 9:00 Lisbon time and confirms its date and time. ChatGPT may ask for confirmation first."
             },
             {
               "description": "Check the weather for a destination",
