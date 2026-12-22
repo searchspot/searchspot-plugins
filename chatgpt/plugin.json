@@ -29,20 +29,20 @@
             {
               "description": "Search hotels with live prices for given dates",
               "prompt": "Find mid-range hotels in central Lisbon for 12-16 May 2027 for two adults, both Indian nationals.",
-              "tools_triggered": "search_hotels",
-              "expected_behavior": "Lists hotels in or near central Lisbon with prices for the four-night stay and two adults. Prices are live, so hotels and amounts vary. Nothing is saved or booked."
+              "tools_triggered": "search_hotels, get_hotel_rooms",
+              "expected_behavior": "Lists hotels in or near central Lisbon with prices for the four-night stay and two adults, and may check live room rates for a few of them. Prices are live, so hotels and amounts vary. Nothing is saved or booked."
             },
             {
               "description": "Search flights",
               "prompt": "What is the cheapest non-stop flight from Delhi to Goa on 3 March 2027 for one adult?",
-              "tools_triggered": "search_flights",
-              "expected_behavior": "Lists flights from Delhi to Goa on that date with airline, times and fare, and points out the cheapest non-stop one, or says none was found. Nothing is booked."
+              "tools_triggered": "search_flights, quote_flights",
+              "expected_behavior": "Lists flights from Delhi to Goa on that date with airline, times and fare, and points out the cheapest non-stop one, or says none was found. It may confirm the live fare of that flight. Nothing is booked."
             },
             {
               "description": "List saved trips. The review account already has a Lisbon trip.",
               "prompt": "Show my saved SearchSpot trips and their dates.",
               "tools_triggered": "list_trips",
-              "expected_behavior": "Lists the trips saved in the connected account with their names, destinations and dates, including the Lisbon trip on 12-16 May 2027."
+              "expected_behavior": "Lists the trips saved in the connected account with their names and dates, including the Lisbon trip on 12-16 May 2027."
             },
             {
               "description": "Set a reminder on a saved trip. The review account already has a Lisbon trip.",
