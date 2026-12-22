@@ -24,6 +24,7 @@ Never commit:
 | `claude/` | Claude plugin. Everything it uses must be inside this folder (the directory installs only it). |
 | `claude/skills/` | The only copy of the skills; the ChatGPT build copies them in. |
 | `chatgpt/` | ChatGPT manifest (`plugin.json`, `mcp.json`, logo); zipped by `scripts/build-chatgpt.sh`. |
+| `server.json` | MCP Registry entry; published by the release workflow. |
 | `.claude-plugin/marketplace.json` | Lets Claude Code install `claude/` straight from this repo. |
 
 ## Rules
@@ -38,8 +39,8 @@ Never commit:
   directory forbids it). Payment happens only on SearchSpot checkout.
 - **Disclose behaviour in `claude/README.md`.** Every host contacted and what is sent; the
   Claude directory's security scan compares the plugin against its README.
-- **Versioning.** Raise `version` in `claude/.claude-plugin/plugin.json` and
-  `chatgpt/plugin.json` whenever their listing, logo, skills or server URL change, then tag
+- **Versioning.** Raise `version` in `claude/.claude-plugin/plugin.json`,
+  `chatgpt/plugin.json` and `server.json` together whenever their listing, logo, skills or server URL change, then tag
   `v<version>`.
 - **Directory rules that bite:** plugin `name` lowercase-hyphenated; README of 40+ words; no
   `.DS_Store`, symlinks or binaries other than PNG/JPEG/GIF/WebP/SVG/fonts in `claude/`; files

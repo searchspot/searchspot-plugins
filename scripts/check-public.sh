@@ -6,7 +6,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-allowed='^(README\.md|LICENSE|CLAUDE\.md|\.gitignore|\.claude-plugin/marketplace\.json|scripts/[a-z-]+\.sh|\.github/(workflows/[a-z-]+\.yml|dependabot\.yml)|claude/(README\.md|LICENSE|\.mcp\.json|\.claude-plugin/plugin\.json|assets/[a-z-]+\.(svg|png)|skills/[a-z-]+/SKILL\.md)|chatgpt/(plugin\.json|mcp\.json|assets/[a-z-]+\.png))$'
+allowed='^(README\.md|LICENSE|CLAUDE\.md|server\.json|\.gitignore|\.claude-plugin/marketplace\.json|scripts/[a-z-]+\.sh|\.github/(workflows/[a-z-]+\.yml|dependabot\.yml)|claude/(README\.md|LICENSE|\.mcp\.json|\.claude-plugin/plugin\.json|assets/[a-z-]+\.(svg|png)|skills/[a-z-]+/SKILL\.md)|chatgpt/(plugin\.json|mcp\.json|assets/[a-z-]+\.png))$'
 
 status=0
 

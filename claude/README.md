@@ -70,7 +70,7 @@ only what a search needs (destination, dates, guests, lead-guest nationality).
 ## Support
 
 Questions or problems: [searchspot.ai/contact-us](https://www.searchspot.ai/contact-us).
-Terms: [searchspot.ai/terms](https://www.searchspot.ai/terms).
+Terms: [searchspot.ai/terms-of-service](https://www.searchspot.ai/terms-of-service).
 
 ## License
 
