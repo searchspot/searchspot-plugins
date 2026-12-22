@@ -20,8 +20,15 @@ assert all(len(p) <= 128 for p in prompts), "default prompts are at most 128 cha
 for key in ("displayName", "shortDescription", "longDescription", "developerName",
             "privacyPolicyURL", "termsOfServiceURL", "supportURL", "websiteURL", "logo"):
     assert ui.get(key), f"interface.{key} is required"
+for key, limit in (("displayName", 30), ("shortDescription", 30), ("longDescription", 4000)):
+    assert len(ui[key]) <= limit, f"interface.{key} is at most {limit} characters"
 for name, server in mcp["mcpServers"].items():
     assert server["url"].startswith("https://"), f"{name}: url must be https"
+    auth = server.get("extensions", {}).get("com.openai", {}).get("auth", {})
+    assert auth.get("type") == "oauth", f"{name}: extensions.com.openai.auth.type must be oauth"
+    for key in ("authorizationUrl", "tokenUrl"):
+        assert auth.get(key, "").startswith("https://"), f"{name}: auth.{key} must be https"
+    assert auth.get("client", {}).get("mode"), f"{name}: auth.client.mode is required"
 EOF
 
 cp "$root/chatgpt/plugin.json" "$root/chatgpt/mcp.json" "$stage/"
