@@ -28,7 +28,7 @@
           "positive": [
             {
               "description": "Search hotels with live prices for given dates",
-              "prompt": "Find mid-range hotels in central Lisbon for 12-16 May 2027 for two adults.",
+              "prompt": "Find mid-range hotels in central Lisbon for 12-16 May 2027 for two adults, both Indian nationals.",
               "tools_triggered": "search_hotels",
               "expected_behavior": "Lists hotels in or near central Lisbon with prices for the four-night stay and two adults. Prices are live, so hotels and amounts vary. Nothing is saved or booked."
             },
