@@ -42,6 +42,14 @@ Destructive (Claude asks before running): `delete_trip`, `delete_price_watch`, `
 `delete_reminder`, `remove_from_cart`, `add_to_cart` (replaces an item already in the cart),
 `ask_searchspot` (SearchSpot's trip planner, which can change your trips and cart).
 
+## What the tools can change
+
+They can create, update and delete your trips, price watches and reminders, and add or remove cart
+items. Deleting a trip also deletes its price watches and reminders. SearchSpot sends you the
+alerts and reminders you set. When you ask for something that needs a person, the trip planner can
+pass your request to SearchSpot's concierge team, who may contact a hotel or other vendor for you.
+The tools take no payment: you pay on searchspot.ai.
+
 ## What the plugin runs, sends and fetches
 
 - It runs nothing on your machine: no hooks, scripts or local servers.
