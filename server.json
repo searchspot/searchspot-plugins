@@ -3,7 +3,7 @@
   "name": "io.github.searchspot/searchspot",
   "title": "SearchSpot",
   "description": "Plan and book trips: live hotel and flight search, saved trips, price watches and checkout links.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.searchspot.ai/developers",
   "repository": {
     "url": "https://github.com/searchspot/searchspot-plugins",

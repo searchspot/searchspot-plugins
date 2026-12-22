@@ -45,7 +45,7 @@ Never commit:
 - **Directory rules that bite:** plugin `name` lowercase-hyphenated; README of 40+ words; no
   `.DS_Store`, symlinks or binaries other than PNG/JPEG/GIF/WebP/SVG/fonts in `claude/`; files
   under 256 KiB; remote MCP URLs `https://`. ChatGPT: at most 3 `defaultPrompt`s of 128
-  characters, no `.app.json`.
+  characters, `shortDescription` of at most 30, no `.app.json`.
 
 ## Before pushing
 
