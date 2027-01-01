@@ -229,7 +229,7 @@ jobs:
       - name: Run OpenCodeReview
         id: ocr
         if: steps.pr.outputs.head_sha
-        uses: alibaba/open-code-review@9339d320c27ba6713f70c3f220d14d8e9edb21fe # v1.15.4
+        uses: alibaba/open-code-review@fcc59d0f86d7ea7249d9678eb3efa71327c42576 # v1.15.5
         with:
           ocr_version: ${{ steps.choose.outputs.version }}
           llm_url: https://api.fireworks.ai/inference/v1
